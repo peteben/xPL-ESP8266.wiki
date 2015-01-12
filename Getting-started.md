@@ -87,6 +87,9 @@ By default, all code goes into iram, which is only 32k, so it is easy to overflo
 
 Use ICACHE\_FLASH\_ATTR on your functions to make sure they go into irom instead.Irom resides off-chip on a 4M flash ROM, thus leaving about 240-440kB for applications. Although the final compiled program appears huge (about 180k in irom, and 28k in iram), most of this is library code that runs the Wifi and IP stacks. The actual user application is something like 8k.
 
+**Testing**
+Normally, xPL requires a hub application to be running in order to repeat xPL messages. This is pretty easy to setup. But if you don't have an xPL setup, you can use the included xPl_tester application. It just listens and sends UDP messages to and from the ESP8266.
+
 ### Questions?
 
 The [ESP8266 community forums](http://www.esp8266.com/) are an important resource, along with the wiki. For xPL related queries, the [xPL forums](http://xplproject.org.uk/forums/viewforum.php?f=2) will be a good place to start.
