@@ -88,6 +88,7 @@ By default, all code goes into iram, which is only 32k, so it is easy to overflo
 Use ICACHE\_FLASH\_ATTR on your functions to make sure they go into irom instead.Irom resides off-chip on a 4M flash ROM, thus leaving about 240-440kB for applications. Although the final compiled program appears huge (about 180k in irom, and 28k in iram), most of this is library code that runs the Wifi and IP stacks. The actual user application is something like 8k.
 
 **Testing**
+
 Normally, xPL requires a hub application to be running in order to repeat xPL messages. This is pretty easy to setup. But if you don't have an xPL setup, you can use the included xPl_tester application. It just listens and sends UDP messages to and from the ESP8266.
 
 ### Questions?
@@ -109,3 +110,4 @@ V1.0 Initial release
 V1.1 Streamlined tools installation by indicating the location of a 32-bit compiler. Changed default directory to **E:\ESP8266.** Removed dependence on esptool.exe by using the python esptool-py to generate firmware images. Updated link to 'Termie'. Added link to Python 2.7. Revised library warning. Added 'What is xPL' section.  
 
 V1.2 Converted to markdown for wiki.
+V1.3 Added mention of xPL_tester app.
